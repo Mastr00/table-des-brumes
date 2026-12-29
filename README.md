@@ -25,3 +25,7 @@ Pour une installation indépendante, utilise un projet Supabase avec Auth par e-
 Cette œuvre inclut du matériel issu du System Reference Document 5.2.1 (« SRD 5.2.1 ») de Wizards of the Coast LLC, disponible à l’adresse https://www.dndbeyond.com/srd. Le SRD 5.2.1 est régi par la Licence Creative Commons Attribution 4.0 International, disponible à l’adresse https://creativecommons.org/licenses/by/4.0/legalcode.
 
 Le PDF français est fourni avec un sommaire et un index de recherche dérivés pour la navigation dans les règles. Les personnages et figurines utilisent des modèles 3D texturés créés avec Higgsfield.
+
+## Licence
+
+Le code est publié sous [licence MIT](LICENSE). Elle ne couvre pas les contenus de tiers : le SRD 5.2.1 et ses dérivés restent sous CC BY 4.0, et les polices gardent leur propre licence.
